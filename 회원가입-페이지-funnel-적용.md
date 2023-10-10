@@ -78,7 +78,7 @@ export default function SignupPage() {
         <AuthForm
           onSubmit={goToProfileInfo}
           buttonText="다음"
-          isCheckValid="ture"
+          isCheckValid=true
         />
       )}
       {step === '프로필정보' && (
